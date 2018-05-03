@@ -1,4 +1,5 @@
 Welcome to the LabVIEW wiki!
-[ProCoDA](ProCoDA)
-[Spectrophometer]
-[Gas Chromatograph]
+
+- [ProCoDA](ProCoDA)
+- [Spectrophometer](Spectrophometer)
+- [Gas Chromatograph](Gas_Chromatograph)
