@@ -22,3 +22,4 @@ The first 3 items only need to be installed on your computer once. If there are 
 |11/30/2016|	added shared variables to state exit logic so that variables would have the correct index values.|
 |12/3/2016|	added temperature/depth control based on water temperature target|
 |1/30/2017|	added new external code for PID water depth/temperature control|
+|9/26/2018| added modbus com for HF turbidimeters |
