@@ -11,7 +11,7 @@ The first 3 items only need to be installed on your computer once. If there are 
 
 |Date	|update|
 | - | - |
-|9/29/2018| added modbus rtu for HF meters. Deleted other com protocols. Optional com port info
+|9/29/2018| added modbus rtu for HF meters. Deleted other com protocols. Optional com port info. HF meters must all be connected through a single com port. USB com ports may work better than old serial ports. I adjusted the Modbus RTU timeout to 500 ms.|
 |9/26/2018| added modbus ASCII com for HF turbidimeters |
 |1/30/2017|	added new external code for PID water depth/temperature control|
 |12/3/2016|	added temperature/depth control based on water temperature target|
