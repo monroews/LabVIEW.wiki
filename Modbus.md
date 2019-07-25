@@ -31,4 +31,4 @@ This standard works with either A or B cables.
 |[Golander Pump](http://golanderpump.com/pub/media/updown/manuals/BT-SV2_manual.pdf)|[modbus manual](http://golanderpump.com/pub/media/updown/manuals/Peristaltic_Pump_MODBUS.pdf)|
 |[HF turbidimeter old series](http://www.hfscientific.com/DAMP/OM-24031_MicroTOL_Online_turbidimeter_manual-rev2-7(Old-series).pdf)|page 23)|no parity|
 |[HF UV meter](general manual)|[modbus manual]()|
-|[ChemTrac HydroACT](general manual)|[modbus manual]()|
+|[ChemTrac HydroACT](general manual)|[modbus manual](https://github.com/monroews/About/raw/master/ChemTrac%20HydroACT%20ModbusMap%20(2).pdf)|
