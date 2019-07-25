@@ -18,15 +18,17 @@ jump pin 4 (External DC power input) to 10 (Positive of internal +12V power sour
 jump pin 8 (Ground of external power) to 11 (Ground of Internal power source)
 
 ## Our Ethernet cable standard
+This standard works with either A or B cables.
 
 | RS485 | RJ45 pin | Ethernet color | DB 9 and 15 wires |
 |---|---|---|---|
 | A | 4 | Blue | Red |
 | B | 5 | White with blue stripe | Green |
 
+## Device datasheets
 |Device| modbus manual| parity |
 |---|---|---|
 |[Golander Pump](http://golanderpump.com/pub/media/updown/manuals/BT-SV2_manual.pdf)|[modbus manual](http://golanderpump.com/pub/media/updown/manuals/Peristaltic_Pump_MODBUS.pdf)|
-|[HF turbidimeter](general manual)|[modbus manual]()|
+|[HF turbidimeter old series](http://www.hfscientific.com/DAMP/OM-24031_MicroTOL_Online_turbidimeter_manual-rev2-7(Old-series).pdf)|page 23)|no parity|
 |[HF UV meter](general manual)|[modbus manual]()|
 |[ChemTrac HydroACT](general manual)|[modbus manual]()|
