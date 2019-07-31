@@ -1,7 +1,7 @@
 In order to use ProCoDA software you need to install 4 components. ProCoDA is currently a 64 bit application.
 
 - [LabVIEW Run time engine 2015](http://www.ni.com/download/labview-run-time-engine-2015-sp1/5841/en/)
-- [National Instruments Data Acquisition 15.1.1 for acquiring voltage data from sensors](http://www.ni.com/download/ni-daqmx-run-time-engine-15.1.1/5667/en/)
+- [National Instruments Data Acquisition 18.61 for acquiring voltage data from sensors](https://www.ni.com/en-us/support/downloads/drivers/download.ni-daqmx.html#291872) (the highest version we can use until we upgrade to a new version of LabVIEW (Currently at 2015))
 - [National Instruments VISA (for serial communication with instruments)](http://www.ni.com/download/ni-visa-15.0.1/5693/en/)
 - [ProCoDA zipped installer](https://github.com/monroews/LabVIEW/raw/master/ProCoDA%20Installer.zip)
 
