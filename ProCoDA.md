@@ -11,6 +11,7 @@ The first 3 items only need to be installed on your computer once. If there are 
 
 |Date	|update|
 | - | - |
+|7/31/2019|added clock on data acquisition and logic loops to run at data acquisition rate. HF turbidimeter now requires data rate.|
 |7/25/2019|eliminated "add before" options in rule editor, changed chemtrac to no parity, Golander pump turns off on Off state, impossible to delete on off setpoints|
 | 7/23/2019|Added modbus devices Golander and Chemtrac HydroACT|
 | 2/21/2019|Slowed default data acquisition to read 25 scans each time (net rate of 100 Hz with 25 point averaging). Added read all scans in buffer to handle computer bottlenecks. New graph with multiple plots and two axis.|
