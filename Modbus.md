@@ -20,10 +20,10 @@ jump pin 8 (Ground of external power) to 11 (Ground of Internal power source)
 ## Our Ethernet cable standard
 This standard works with either A or B cables.
 
-| RS485 | RJ45 pin | Ethernet color | DB 9 and 15 wires |
-|---|---|---|---|
-| A | 4 | Blue | Red |
-| B | 5 | White with blue stripe | Green |
+| RS485 | RJ45 pin | Ethernet color | DB 9 and 15 wires | DB pins |
+|---|---|---|---|---|
+| A | 4 | Blue | Red | 2 |
+| B | 5 | White with blue stripe | Green | 3 |
 
 ## Device datasheets
 |Device| modbus manual| parity |
