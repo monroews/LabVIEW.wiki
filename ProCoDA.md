@@ -5,6 +5,8 @@ In order to use ProCoDA software you need to install 4 components. ProCoDA is cu
 - [National Instruments VISA (for serial communication with instruments)](http://www.ni.com/download/ni-visa-15.0.1/5693/en/)
 - [ProCoDA zipped installer](https://github.com/monroews/LabVIEW/raw/master/ProCoDA%20Installer.zip)
 
+- [Modbus driver using advantech-bb 485usb9f-2w](http://www.bb-elec.com/getattachment/d21dc7d2-d20b-4a70-9011-5fa405c842a8/USB_Drivers_PKG_v2-12-26-(Win-10).zip.aspx)
+
 The first 3 items only need to be installed on your computer once. If there are updates to ProCoDA, all you need to do is reinstall the 4th item.
 
 ## Update log
