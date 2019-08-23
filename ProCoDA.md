@@ -15,6 +15,7 @@ The first 3 items only need to be installed on your computer once. If there are 
 
 |Date	|update|
 | - | - |
+|8/23/2019| serial port for modbus communication is initialized once on first call|
 |8/13/2019|upgrade to LabVIEW 2019. Includes upgrade to Golander pump controller|
 |7/31/2019|added clock on data acquisition and logic loops to run at data acquisition rate. HF turbidimeter now requires data rate.|
 |7/25/2019|eliminated "add before" options in rule editor, changed chemtrac to no parity, Golander pump turns off on Off state, impossible to delete on off setpoints|
