@@ -25,6 +25,8 @@ This standard works with either A or B cables.
 | A | 4 | Blue | Red | 2 |
 | B | 5 | White with blue stripe | Green | 3 |
 
+
+
 ## Device datasheets
 |Device| modbus manual| parity |
 |---|---|---|
@@ -32,3 +34,14 @@ This standard works with either A or B cables.
 |[HF turbidimeter old series](http://www.hfscientific.com/DAMP/OM-24031_MicroTOL_Online_turbidimeter_manual-rev2-7(Old-series).pdf)|page 23)|no parity|
 |[HF UV meter](http://media.wattswater.com/OM-24031_MicroTOL_Online_turbidimeter_manual-rev2-7(Old-series).pdf)|[modbus manual]()||
 |[ChemTrac HydroACT](https://chemtrac.com/wp-content/uploads/HydroACT-Series-Handout-062317.pdf)|[modbus manual](https://github.com/monroews/About/raw/master/ChemTrac%20HydroACT%20ModbusMap%20(2).pdf)| change to no parity|
+
+## Golander pump pinout
+
+|DB15 pin| description| connect to|
+|---|---|---|
+|2|B|red wire|
+|3|A|green wire|
+|4|Power input| 10|
+|8|Ground of external power| 11|
+|10| + 12V power supply|4|
+|11| ground of power supply|8|
