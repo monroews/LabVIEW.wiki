@@ -1,6 +1,6 @@
 # New Version (LabVIEW 2019) released that requires a complete install (all 5 steps)
 
-In order to use ProCoDA software you need to install 4 components. ProCoDA is currently a 64 bit application.
+In order to use ProCoDA software you need to install 5 components. The 5th component is for connecting with Modbus devices. ProCoDA is currently a 64 bit application.
 
 - [LabVIEW Run time engine 2019](http://www.ni.com/en-us/support/downloads/software-products/download.labview.html#301740)
 - [National Instruments Data Acquisition 19.1 for acquiring voltage data from sensors](https://www.ni.com/en-us/support/downloads/drivers/download.ni-daqmx.html#311818) 
