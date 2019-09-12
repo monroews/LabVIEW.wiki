@@ -14,8 +14,9 @@ We invented our own wiring standard to make it easy to add devices on a RS485 ne
 |Ethernet splitter| [ODC18 BS](https://www.amazon.com/dp/B00OPE3MH0/ref=pe_2640190_232586610_TE_dp_i1)| ![](https://images-na.ssl-images-amazon.com/images/I/61ZDNNS53eL._SL1000_.jpg)| daisy chain devices |
 
 ## Golander pump connector wiring
-jump pin 4 (External DC power input) to 10 (Positive of internal +12V power source)
-jump pin 8 (Ground of external power) to 11 (Ground of Internal power source)
+
+* jump pin 4 (External DC power input) to 10 (Positive of internal +12V power source)
+* jump pin 8 (Ground of external power) to 11 (Ground of Internal power source)
 
 ## Our Ethernet cable standard
 This standard works with either A or B cables.
