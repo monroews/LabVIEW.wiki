@@ -15,6 +15,7 @@ The first 3 items only need to be installed on your computer once. If there are 
 
 |Date	|update|
 | - | - |
+|10/27/2019| added Golander pump code that uses two different flows for two different sets of states|
 |9/3/2019| modbus com with multiple types of devices now has few errors. ALL MODBUS DEVICES MUST HAVE EVEN PARITY|
 |8/23/2019| serial port for modbus communication is initialized once on first call|
 |8/13/2019|upgrade to LabVIEW 2019. Includes upgrade to Golander pump controller|
