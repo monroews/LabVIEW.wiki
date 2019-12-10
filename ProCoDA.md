@@ -15,7 +15,9 @@ The first 3 items only need to be installed on your computer once. If there are 
 
 |Date	|update|
 | - | - |
-|11/5/2019| changed state log to .tsv and replace " " with "_" in filenames.
+|12/10/2019|HF and Chemtrac external code won't try to read from modbus until they have the correct number of setpoint inputs. In addition, the chemtrac read all code will only attempt to read after there has been a modbus communication error after the 3rd call to the code. This will share processor time in ProCoDA so that hopefully ProCoDA will remain more responsive when there are communication errors.| 
+|12/7/2019| split chemtrac external code into a read all and store in a buffer, and a read register from the buffer.|
+|11/5/2019| changed state log to .tsv and replace " " with "_" in filenames.|
 |10/27/2019| added Golander pump code that uses two different flows for two different sets of states|
 |9/3/2019| modbus com with multiple types of devices now has few errors. ALL MODBUS DEVICES MUST HAVE EVEN PARITY|
 |8/23/2019| serial port for modbus communication is initialized once on first call|
