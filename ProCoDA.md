@@ -14,7 +14,7 @@ The first 3 items only need to be installed on your computer once. If there are 
 
 |Date	|update| Version |
 | - | - | - |
-| 2/21/2020 | Increased Modbus timeout for reading registers from 100 ms to 140 ms so that HFAccUView works| 2.0.0.14 |
+| 2/21/2020 | Increased Modbus timeout for reading registers from 100 ms to 140 ms so that HFAccUView works| 2.0.0.16 |
 | 2/21/2020 | Increased Modbus delay between devices from 120 ms to 200 ms so that old rs232 to rs485 adapters work| 2.0.0.14 |
 | 2/19/2020 | Added version number and fixed logic in Chemtrac read | 2.0.0.13 |
 |12/10/2019|HF and Chemtrac external code won't try to read from modbus until they have the correct number of setpoint inputs. In addition, the chemtrac read all code will only attempt to read after there has been a modbus communication error after the 3rd call to the code. This will share processor time in ProCoDA so that hopefully ProCoDA will remain more responsive when there are communication errors.| |
