@@ -12,7 +12,7 @@ The first 3 items only need to be installed on your computer once. If there are 
 
 |Date	|update| Version |
 | - | - | - |
-| 2/28/2020 | Added 5 ms delay inside Modbus read so that the read function shares processor time. This significantly improves performance when a device doesn't respond.| 2.0.0.17 |
+| 2/28/2020 | Added 5 ms delay inside Modbus read so that the read function shares processor time. This doesn't seem to have been an improvement.| 2.0.0.17 |
 | 2/21/2020 | Increased Modbus timeout for reading registers from 100 ms to 140 ms so that HFAccUView works| 2.0.0.16 |
 | 2/21/2020 | Increased Modbus delay between devices from 120 ms to 200 ms so that old rs232 to rs485 adapters work| 2.0.0.14 |
 | 2/19/2020 | Added version number and fixed logic in Chemtrac read | 2.0.0.13 |
