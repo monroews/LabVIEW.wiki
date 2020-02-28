@@ -1,5 +1,3 @@
-# New Version (LabVIEW 2019) released that requires a complete install (all 5 steps)
-
 In order to use ProCoDA software you need to install 5 components. The 5th component is for connecting with Modbus devices. ProCoDA is currently a 64 bit application.
 
 1.  [LabVIEW Run time engine 2019](http://www.ni.com/en-us/support/downloads/software-products/download.labview.html#301740)
@@ -14,7 +12,7 @@ The first 3 items only need to be installed on your computer once. If there are 
 
 |Date	|update| Version |
 | - | - | - |
-| 2/28/2020 | Added 5 ms delay inside Modbus read so that the read function shares processor time| 2.0.0.17 |
+| 2/28/2020 | Added 5 ms delay inside Modbus read so that the read function shares processor time. This significantly improves performance when a device doesn't respond.| 2.0.0.17 |
 | 2/21/2020 | Increased Modbus timeout for reading registers from 100 ms to 140 ms so that HFAccUView works| 2.0.0.16 |
 | 2/21/2020 | Increased Modbus delay between devices from 120 ms to 200 ms so that old rs232 to rs485 adapters work| 2.0.0.14 |
 | 2/19/2020 | Added version number and fixed logic in Chemtrac read | 2.0.0.13 |
@@ -24,7 +22,7 @@ The first 3 items only need to be installed on your computer once. If there are 
 |10/27/2019| added Golander pump code that uses two different flows for two different sets of states| |
 |9/3/2019| modbus com with multiple types of devices now has few errors. ALL MODBUS DEVICES MUST HAVE EVEN PARITY| |
 |8/23/2019| serial port for modbus communication is initialized once on first call| |
-|8/13/2019|upgrade to LabVIEW 2019. Includes upgrade to Golander pump controller| |
+|8/13/2019|**upgrade to LabVIEW 2019. **Includes upgrade to Golander pump controller| |
 |7/31/2019|added clock on data acquisition and logic loops to run at data acquisition rate. HF turbidimeter now requires data rate.| |
 |7/25/2019|eliminated "add before" options in rule editor, changed chemtrac to no parity, Golander pump turns off on Off state, impossible to delete on off setpoints| |
 | 7/23/2019|Added modbus devices Golander and Chemtrac HydroACT| |
