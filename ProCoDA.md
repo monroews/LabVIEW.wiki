@@ -12,7 +12,7 @@ The first 3 items only need to be installed on your computer once. If there are 
 
 |Date	|update| Version |
 | - | - | - |
-| 2/29/2020 | Created 1 s offset to modbus meter reads so they don't all read at the same time. Smart modbus delay that only delays if needed| 2.0.0.17 |
+| 2/29/2020 | Created 1 s offset to modbus meter reads so they don't all read at the same time. Smart modbus delay that only delays if needed| 2.0.0.19 |
 | 2/28/2020 | Added 5 ms delay inside Modbus read so that the read function shares processor time. This doesn't seem to have been an improvement.| 2.0.0.17 |
 | 2/21/2020 | Increased Modbus timeout for reading registers from 100 ms to 140 ms so that HFAccUView works| 2.0.0.16 |
 | 2/21/2020 | Increased Modbus delay between devices from 120 ms to 200 ms so that old rs232 to rs485 adapters work| 2.0.0.14 |
