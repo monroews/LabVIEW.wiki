@@ -44,6 +44,6 @@ This standard works with either A or B cables.
 |2|B|red wire|
 |3|A|green wire|
 |4|Power input| 10|
-|8|Ground of external power| 11|
+|8|Ground of external power| 11, white wire|
 |10| + 12V power supply|4|
 |11| ground of power supply|8|
