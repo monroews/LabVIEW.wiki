@@ -25,6 +25,7 @@ This standard works with either A or B cables.
 |---|---|---|---|---|
 | A | 4 | Blue | Red | 2 |
 | B | 5 | White with blue stripe | Green | 3 |
+|ground|8| Brown | white | 8 |
 
 
 
