@@ -3,7 +3,7 @@ In order to use ProCoDA software you need to install 5 components. The 5th compo
 1.  [LabVIEW Run time engine 2019](http://www.ni.com/en-us/support/downloads/software-products/download.labview.html#301740)
 1.  [National Instruments Data Acquisition 19.1 for acquiring voltage data from sensors](https://www.ni.com/en-us/support/downloads/drivers/download.ni-daqmx.html#311818) 
 1.  [National Instruments VISA (for serial communication with instruments)](http://www.ni.com/download/ni-visa-15.0.1/5693/en/)
-1.  [ProCoDA zipped installer](https://github.com/monroews/LabVIEW/raw/master/ProCoDA%20Installer.zip)
+1.  [ProCoDA zipped installer](https://github.com/monroews/LabVIEW/raw/64a07b6d987a4126583a02b662944bd12a1a1d3b/ProCoDA%20Installer.zip) (reverting to Dec 7, 2019 version)
 1.  [Modbus driver using advantech-bb 485usb9f-2w](http://www.bb-elec.com/getattachment/d21dc7d2-d20b-4a70-9011-5fa405c842a8/USB_Drivers_PKG_v2-12-26-(Win-10).zip.aspx)
 
 The first 3 items only need to be installed on your computer once. If there are updates to ProCoDA, all you need to do is reinstall the 4th item. The 5th item is the RS232 - RS485 converter driver.
