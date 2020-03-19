@@ -3,7 +3,7 @@ In order to use ProCoDA software you need to install 5 components. The 5th compo
 1.  [LabVIEW Run time engine 2019](http://www.ni.com/en-us/support/downloads/software-products/download.labview.html#301740)
 1.  [National Instruments Data Acquisition 19.1 for acquiring voltage data from sensors](https://www.ni.com/en-us/support/downloads/drivers/download.ni-daqmx.html#311818) 
 1.  [National Instruments VISA (for serial communication with instruments)](http://www.ni.com/download/ni-visa-15.0.1/5693/en/)
-1.  [ProCoDA zipped installer](https://github.com/monroews/LabVIEW/raw/64a07b6d987a4126583a02b662944bd12a1a1d3b/ProCoDA%20Installer.zip) (reverting to Dec 7, 2019 version)
+1.  [ProCoDA zipped installer](https://github.com/monroews/LabVIEW/raw/master/ProCoDA%20Installer.zip)
 1.  [Modbus driver using advantech-bb 485usb9f-2w](http://www.bb-elec.com/getattachment/d21dc7d2-d20b-4a70-9011-5fa405c842a8/USB_Drivers_PKG_v2-12-26-(Win-10).zip.aspx)
 
 The first 3 items only need to be installed on your computer once. If there are updates to ProCoDA, all you need to do is reinstall the 4th item. The 5th item is the RS232 - RS485 converter driver.
@@ -12,6 +12,7 @@ The first 3 items only need to be installed on your computer once. If there are 
 
 |Date	|update| Version |
 | - | - | - |
+| 3/19/2020 | Completely rebuilt modbus interface. Created modbus buffer and a separate loop for modbus director | 3.0.0.2 |
 | 3/1/2020 | Set smart modbus delay to 1 s for chemtrac. Confirmed that terminal 120 ohm resistor is needed| 2.0.0.22 |
 | 2/29/2020 | Created 1 s offset to modbus meter reads so they don't all read at the same time. Smart modbus delay that only delays if needed| 2.0.0.19 |
 | 2/28/2020 | Added 5 ms delay inside Modbus read so that the read function shares processor time. This doesn't seem to have been an improvement.| 2.0.0.17 |
