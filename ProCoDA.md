@@ -12,6 +12,7 @@ The first 3 items only need to be installed on your computer once. If there are 
 
 |Date	|update| Version |
 | - | - | - |
+| 3/24/2020 | Abort of open calibration file in Photometer doesn't erase calibration data | 3.0.0.3|
 | 3/19/2020 | Completely rebuilt modbus interface. Created modbus buffer and a separate loop for modbus director | 3.0.0.2 |
 | 3/1/2020 | Set smart modbus delay to 1 s for chemtrac. Confirmed that terminal 120 ohm resistor is needed| 2.0.0.22 |
 | 2/29/2020 | Created 1 s offset to modbus meter reads so they don't all read at the same time. Smart modbus delay that only delays if needed| 2.0.0.19 |
