@@ -1,3 +1,8 @@
+# Learn about ProCoDA
+
+The ProCoDA manual and tutorial is part of an [Environmental Engineering Laboratory Manual](https://monroews.github.io/EnvEngLabTextbook/ProCoDA/ProCoDA.html) developed at Cornell University.
+
+# Install directions
 In order to use ProCoDA software you need to install 5 components. The 5th component is for connecting with Modbus devices. ProCoDA is currently a 64 bit application.
 
 1.  [LabVIEW Run time engine 2019](http://www.ni.com/en-us/support/downloads/software-products/download.labview.html#301740)
