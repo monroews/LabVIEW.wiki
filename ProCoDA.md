@@ -17,6 +17,7 @@ The first 3 items only need to be installed on your computer once. If there are 
 
 |Date	|update| Version |
 | - | - | - |
+| 7/17/2020 | Increased Modbus timeout from 1 s to 2 s to see if that will enable chemtrac communication| 3.0.0.6 |
 | 3/24/2020 | PID change I and D terms to have units of seconds. Eliminate multiply by 100 for output. Use PID VI that is part of LabVIEW package.|3.0.0.5|
 | 3/24/2020 | Abort of open calibration file in Photometer doesn't erase calibration data | 3.0.0.3|
 | 3/19/2020 | Completely rebuilt modbus interface. Created modbus buffer and a separate loop for modbus director | 3.0.0.2 |
