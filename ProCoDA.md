@@ -17,6 +17,7 @@ The first 3 items only need to be installed on your computer once. If there are 
 
 |Date	|update| Version |
 | - | - | - |
+| 7/22/2020 | Fixed Golander firmware bug that doesn't update both on/off and cw/ccw with a single write | 3.0.0.9 |
 | 7/22/2020 | Fixed two wiring issues so that chemtrac read all and modbus read all both work | 3.0.0.8 |
 | 7/17/2020 | Increased Modbus timeout from 1 s to 2 s to see if that will enable chemtrac communication (not an improvement)| 3.0.0.6 |
 | 3/24/2020 | PID change I and D terms to have units of seconds. Eliminate multiply by 100 for output. Use PID VI that is part of LabVIEW package.|3.0.0.5|
