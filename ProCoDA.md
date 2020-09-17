@@ -17,6 +17,7 @@ The first 3 items only need to be installed on your computer once. If there are 
 
 |Date	|update| Version |
 | - | - | - |
+| 9/17/2020 | Replace -999 error code with x.xxxx999 so it doesn't mess up graphs and PID | 3.0.1.0 |
 | 7/22/2020 | Fixed Golander firmware bug that doesn't update both on/off and cw/ccw with a single write | 3.0.0.9 |
 | 7/22/2020 | Fixed two wiring issues so that chemtrac read all and modbus read all both work | 3.0.0.8 |
 | 7/17/2020 | Increased Modbus timeout from 1 s to 2 s to see if that will enable chemtrac communication (not an improvement)| 3.0.0.6 |
