@@ -13,6 +13,9 @@ In order to use ProCoDA software you need to install 5 components. The 5th compo
 
 The first 3 items only need to be installed on your computer once. If there are updates to ProCoDA, all you need to do is reinstall the 4th item. The 5th item is the RS232 - RS485 converter driver.
 
+## todo
+Golander Pump: write the registers one by one, and the delay time between the write command should be at least 50ms
+Change the error code 999 so that it doesn't round the number before substituting the code so that it doesn't cause a cumulative shift in the value with multiple errors.
 ## Update log
 
 |Date	|update| Version |
