@@ -20,6 +20,7 @@ Change the error code 999 so that it doesn't round the number before substitutin
 
 |Date	|update| Version |
 | - | - | - |
+| 8/30/2022 | new HF MTOL+ for current HF turbidimeters  | 3.0.0.15 |
 | 11/9/2020 | shift 999  to x.xxxxx999, pump state 0 means always, - means not. | 3.0.0.12 |
 | 9/17/2020 | Replace -999 error code with x.xxxx999 so it doesn't mess up graphs and PID | 3.0.1.0 |
 | 7/22/2020 | Fixed Golander firmware bug that doesn't update both on/off and cw/ccw with a single write | 3.0.0.9 |
